@@ -1,22 +1,9 @@
-# Nepal Map — starter prototype
+# Nepal Map — KakaoMap-inspired prototype
+Mobile-first Nepal map using Leaflet and OpenStreetMap.
+Features: real OSM basemap (roads/towns/buildings where mapped), place search via Nominatim, category shortcuts, browser GPS, optional district boundaries via GeoBoundaries, responsive Nepal-branded interface.
 
-This is a mobile-friendly web map prototype using:
-- Leaflet for interactive map display
-- OpenStreetMap tiles (with attribution)
-- GeoBoundaries open administrative boundary metadata for Nepal ADM2 districts
-- Browser geolocation (user permission required)
+## GitHub Pages
+Upload index.html and README.md to repository root. Settings → Pages → Deploy from a branch → main → /(root) → Save. Wait for deployment, then visit https://YOUR-USERNAME.github.io/nepal-map/
 
-## Run / publish
-1. Create a public GitHub repository named `nepal-map`.
-2. Upload `index.html` to the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Under Build and deployment, choose **Deploy from a branch**.
-5. Choose branch `main` and folder `/ (root)`, then Save.
-6. Wait for the Pages URL to appear and open it on your phone.
-
-## Notes
-- This is an early prototype, not a production navigation service.
-- Boundary loading requires internet access and the external GeoBoundaries API.
-- OpenStreetMap tiles require visible attribution. The public OSM tile service has usage rules and is not unlimited commercial hosting.
-- Before a commercial Nepal launch, verify dataset accuracy, licensing/attribution, privacy, performance, accessibility, and hosting requirements.
-- Keep the app in GitHub and test changes before publishing.
+## Important
+Prototype only; no turn-by-turn navigation, live traffic, offline maps, business accounts or reviews yet. Public OSM tile/Nominatim services have usage policies and are not unlimited commercial infrastructure. For production launch, select suitable hosted map/search services, verify boundary accuracy and comply with data attribution/licensing. GPS requires HTTPS and permission.
